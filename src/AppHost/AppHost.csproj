@@ -19,6 +19,7 @@
     <!--#if (UseSqlite)-->
     <PackageReference Include="CommunityToolkit.Aspire.Hosting.SQLite" />
     <!--#endif-->
+    <PackageReference Include="Azure.ResourceManager" />
   </ItemGroup>
 
   <ItemGroup>
